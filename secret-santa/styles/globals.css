@@ -1,0 +1,10 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root { --champagne:#EFE3C8; --gold:#C9A04E; --red:#B5141B; --pine:#2E4A30; --wine:#5A1014; }
+html { scroll-behavior: smooth; }
+body { background: var(--wine); color: var(--champagne); -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.bauble { position:absolute; border-radius:9999px; background: radial-gradient(circle at 32% 28%, #ff8a8f 0 6%, var(--red) 34%, #5a0a0e 100%); box-shadow: 0 14px 30px -10px rgba(0,0,0,.7); }
+.bauble.gold { background: radial-gradient(circle at 32% 28%, #fff1c4 0 6%, var(--gold) 38%, #6b4f1a 100%); }
+@keyframes sway { 0%,100%{ transform: rotate(-2.5deg) } 50%{ transform: rotate(2.5deg) } }
+.sway { transform-origin: top center; animation: sway 7s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .sway { animation: none } html { scroll-behavior: auto } }
